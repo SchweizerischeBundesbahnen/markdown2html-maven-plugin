@@ -74,7 +74,7 @@
 
         <playwright.version>1.65.1</playwright.version>
         <build-helper-maven-plugin.version>3.9.0</build-helper-maven-plugin.version>
-        <exec-maven-plugin.version>3.7.0</exec-maven-plugin.version>
+        <exec-maven-plugin.version>3.8.0</exec-maven-plugin.version>
         <!-- Pinned to the playwright dependency: a browser of another version rasterises differently -->
         <playwright.image>mcr.microsoft.com/playwright/java:v1.61.0</playwright.image>
         <visual.baseline.update>false</visual.baseline.update>
